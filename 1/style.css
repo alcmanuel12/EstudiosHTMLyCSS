@@ -1,0 +1,12 @@
+.card {
+    border: 2px solid grey;
+    width: 280px;
+    padding: 20px;
+    margin: 0 auto;
+    background-color: rgb(209, 209, 209);
+}
+
+.card h4 {
+    color: rgb(75, 75, 75);
+    margin: 0 0 10px 0;
+}
